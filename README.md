@@ -18,6 +18,7 @@
 
 
 
+* 📜 **[dongxiv](https://github.com/dongzhang84/dongxiv)** — A personal arXiv-style archive for my vibe research papers: human ideas and judgement, AI-assisted exploration and writing. Every PDF version is SHA-256 checked. [Live →](https://dongxiv.vercel.app/)
 * 🔭 **[Geometry Research](https://github.com/dongzhang84/geometry-research)** — Discovering new geometry theorems with AI assistants, and building a geometry lab. [Live →](https://geometry-atlas.vercel.app/)
 * 🗺️ **[Geometry Atlas](https://github.com/dongzhang84/geometry-atlas)** — Forty-odd famous plane geometry theorems, grouped into families and linked by how they generalize, dualize and degenerate into one another. A dozen of them are draggable. [Live →](https://dongzhang84.github.io/geometry-atlas/)
 * 📚 **[Vibe Reading](https://github.com/dongzhang84/vibe-reading)** — A reading tool that refuses to summarize until you tell it why you're reading. AI maps your question to chapters; the compression happens in your head. [Live demo →](https://vibe-reading.dev/)
