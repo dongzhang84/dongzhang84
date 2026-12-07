@@ -14,12 +14,20 @@
 > Building AI-powered tools at speed. Learning in public. Shipping before perfect.
 
 
+## 📜 dongxiv — my research papers
+
+**[dongxiv.org →](https://dongxiv.org/)** · [source](https://github.com/dongzhang84/dongxiv)
+
+A personal arXiv-style archive for my vibe research papers: human ideas and judgement, AI-assisted exploration and writing. Permanent IDs, immutable versions, every PDF SHA-256 checked; geometry theorems come with Lean 4 proofs.
+
+Latest: *[Eleven Theorems on the Tetrahedron with a Midsphere](https://dongxiv.org/abs/2611.0001/)* · *[Five Theorems on the Orthocentric Tetrahedron](https://dongxiv.org/abs/2610.0002/)* · *[A Seven-Point Sphere of the Tetrahedron](https://dongxiv.org/abs/2610.0001/)*
+
+
 ## Current Projects
 
 ### Physics & Math
 
 * 🌌 **[Dark Matter Review](https://github.com/dongzhang84/DM_review)** — A three-part review of dark matter: why we need it, what it could be, and how we search for it.
-* 📜 **[dongxiv](https://github.com/dongzhang84/dongxiv)** — A personal arXiv-style archive for my vibe research papers: human ideas and judgement, AI-assisted exploration and writing. Every PDF version is SHA-256 checked. [Live →](https://dongxiv.org/)
 * 🔭 **[Geometry Research](https://github.com/dongzhang84/geometry-research)** — Discovering new geometry theorems with AI assistants, and building a geometry lab. [Live →](https://geometry-atlas.vercel.app/)
 * 🔬 **[PhysLit](https://github.com/dongzhang84/physlit)** — Tests whether frontier LLMs actually understand physics, or just memorized the textbook. v0.1 finding: 70% of failure trials don't realize they failed.
 * ⚡ **[classical_particles](https://github.com/dongzhang84/classical_particles)** — My 2006 undergrad thesis on radiation reaction, re-read twenty years later: it bet on the wrong fix to the Lorentz–Dirac equation, and the experiment it called impossible now has 5σ results.
