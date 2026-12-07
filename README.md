@@ -14,14 +14,7 @@
 > Building AI-powered tools at speed. Learning in public. Shipping before perfect.
 
 
-## 📜 dongxiv — my research papers
-
-**[dongxiv.org →](https://dongxiv.org/)** · [source](https://github.com/dongzhang84/dongxiv)
-
-A personal arXiv-style archive for my vibe research papers: human ideas and judgement, AI-assisted exploration and writing. Permanent IDs, immutable versions, every PDF SHA-256 checked; geometry theorems come with Lean 4 proofs.
-
-Latest: *[Eleven Theorems on the Tetrahedron with a Midsphere](https://dongxiv.org/abs/2611.0001/)* · *[Five Theorems on the Orthocentric Tetrahedron](https://dongxiv.org/abs/2610.0002/)* · *[A Seven-Point Sphere of the Tetrahedron](https://dongxiv.org/abs/2610.0001/)*
-
+📜 **[dongxiv.org](https://dongxiv.org/)** — A personal arXiv-style archive for my vibe research papers.
 
 ## Current Projects
 
