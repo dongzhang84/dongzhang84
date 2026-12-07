@@ -36,10 +36,6 @@
 
 * 📚 **[Vibe Reading](https://github.com/dongzhang84/vibe-reading)** — A reading tool that refuses to summarize until you tell it why you're reading. AI maps your question to chapters; the compression happens in your head. [Live demo →](https://vibe-reading.dev/)
 * 💰 **[BeProfitly](https://github.com/dongzhang84/profitpilot)** — AI tells Shopify sellers what to do next. No dashboards, just answers.
-* 🎬 **[AI Video Decision Assistant](https://aivideopick.com/)** — Stop wasting credits testing various AI video models. Get smart recommendations before you generate.
-* 🤖 **[socrates-finds-you](https://github.com/dongzhang84/socrates-finds-you)** — An automated system that finds people who need STEM, AI, and career mentorship.
-* 📈 **[trend-monitor](https://github.com/dongzhang84/trend-monitor)** — Daily & weekly AI/Tech trends from GitHub, Product Hunt & HN, delivered to your inbox
-* 📡 **[LaunchRadar](https://github.com/dongzhang84/launchradar)** — AI finds Reddit/HN discussions where people need your product, 3-5 high-intent leads daily
 * 🎭 **[Doppelgang](https://github.com/dongzhang84/doppelgang)** — Distill real customers into AI sparring partners for sales training. *(private beta)*
 * 🚀 **[GrowPilot](https://github.com/dongzhang84/growpilot)** — SEO on autopilot. Finds buyer keywords, writes content, and tracks what converts.
 * ⏰ **[TimeLock](https://your-link.com)** — Auto time-block your Notion tasks into Google Calendar with AI scheduling
@@ -52,6 +48,14 @@
 * 📝 **[ACT Math Smart Question Bank](https://acerocket-act-math.netlify.app/session-selection)** — Adaptive ACT practice with personalized weak-area targeting
 * 📐 **[AP Calculus AB Smart Question Bank](https://acerocket-ap-calculus.netlify.app/ap_calculus_ab/)** — Full AP Calc AB coverage with adaptive difficulty and exam-style practice
 * 📐 **[AP Calculus BC Smart Question Bank](https://acerocket-ap-calculus.netlify.app/ap_calculus_bc/)** — Full AP Calc BC coverage with adaptive difficulty and exam-style practice
+
+
+## Completed Projects
+
+* 🎬 **[AI Video Decision Assistant](https://aivideopick.com/)** — Stop wasting credits testing various AI video models. Get smart recommendations before you generate.
+* 🤖 **[socrates-finds-you](https://github.com/dongzhang84/socrates-finds-you)** — An automated system that finds people who need STEM, AI, and career mentorship.
+* 📈 **[trend-monitor](https://github.com/dongzhang84/trend-monitor)** — Daily & weekly AI/Tech trends from GitHub, Product Hunt & HN, delivered to your inbox
+* 📡 **[LaunchRadar](https://github.com/dongzhang84/launchradar)** — AI finds Reddit/HN discussions where people need your product, 3-5 high-intent leads daily
 
 
 ## How I Build
