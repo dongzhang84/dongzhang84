@@ -18,6 +18,7 @@
 
 
 
+* 🌌 **[Dark Matter Review](https://github.com/dongzhang84/DM_review)** — A three-part review of dark matter: why we need it, what it could be, and how we search for it.
 * 🏯 **[xihu-4d](https://github.com/dongzhang84/xihu-4d)** — West Lake in Hangzhou as a 4D model: 3D space plus time. v1 rebuilds the 1910s Broken Bridge and Bai Causeway in the browser, every detail sourced from old photographs and archives. [Live →](https://dongzhang84.github.io/xihu-4d/)
 * 📜 **[dongxiv](https://github.com/dongzhang84/dongxiv)** — A personal arXiv-style archive for my vibe research papers: human ideas and judgement, AI-assisted exploration and writing. Every PDF version is SHA-256 checked. [Live →](https://dongxiv.org/)
 * 🔭 **[Geometry Research](https://github.com/dongzhang84/geometry-research)** — Discovering new geometry theorems with AI assistants, and building a geometry lab. [Live →](https://geometry-atlas.vercel.app/)
