@@ -61,7 +61,7 @@
 
 ## How I Build
 
-📊 **[Personal Dashboard →](https://github.com/dongzhang84/personal_dashboard)** — my live command center: every track, project, daily chore & report in one glance.
+📊 **[Personal Dashboard →](https://personal-dashboard-sandy-pi.vercel.app/)** — my live command center: every track, project, daily chore & report in one glance.
 
 Running a personal OS for indie development — documented in my private [`indie-product-playbook`](https://github.com/dongzhang84/indie-product-playbook):
 
