@@ -18,7 +18,7 @@
 
 ## Current Projects
 
-### Physics & Math
+### Physics & Math Research
 
 * 🌌 **[Dark Matter Review](https://github.com/dongzhang84/DM_review)** — A three-part review of dark matter: why we need it, what it could be, and how we search for it.
 * 🔭 **[Geometry Research](https://github.com/dongzhang84/geometry-research)** — Discovering new geometry theorems with AI assistants, and building a geometry lab. [Live →](https://geometry-atlas.vercel.app/)
@@ -32,6 +32,7 @@
 * 🏯 **[xihu-4d](https://github.com/dongzhang84/xihu-4d)** — West Lake in Hangzhou as a 4D model: 3D space plus time. v1 rebuilds the 1910s Broken Bridge and Bai Causeway in the browser, every detail sourced from old photographs and archives. [Live →](https://dongzhang84.github.io/xihu-4d/)
 * 🗺️ **[Geometry Atlas](https://github.com/dongzhang84/geometry-atlas)** — Forty-odd famous plane geometry theorems, grouped into families and linked by how they generalize, dualize and degenerate into one another. A dozen of them are draggable. [Live →](https://dongzhang84.github.io/geometry-atlas/)
 * 🔭 **[ThalesLab](https://github.com/dongzhang84/thaleslab)** — Exact, interactive physics visualizations — the physics actually runs under the hood, not a pre-rendered animation. First piece: Noether's theorem, symmetry ↔ conservation, live.
+* ✅ **[physics-verify](https://github.com/dongzhang84/physics-verify)** — One-click verification for theoretical physics papers: split a paper into a dependency graph of claims, check each claim by Lean, blind AI recomputation, or human judgment, and show what every conclusion rests on. *(private, coming soon)*
 
 ### Indie Products
 
