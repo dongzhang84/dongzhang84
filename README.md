@@ -31,7 +31,7 @@
 
 * ✅ **[physics-verify](https://github.com/dongzhang84/physics-verify)** — One-click verification for theoretical physics papers: split a paper into a dependency graph of claims, check each claim by Lean, blind AI recomputation, or human judgment, and show what every conclusion rests on. *(private, coming soon)*
 * 🏯 **[xihu-4d](https://github.com/dongzhang84/xihu-4d)** — West Lake in Hangzhou as a 4D model: 3D space plus time. v1 rebuilds the 1910s Broken Bridge and Bai Causeway in the browser, every detail sourced from old photographs and archives. [Live →](https://dongzhang84.github.io/xihu-4d/)
-* 🏠 **[rendeli-3d](https://github.com/dongzhang84/rendeli-3d)** — Restoring Rendeli in 3D: No. 9 Rendeli, Hangzhou, my grandmother's house, rebuilt from photographs. *(just started)*
+* 🏠 **[rendeli-3d](https://github.com/dongzhang84/rendeli-3d)** — Restoring Rendeli in 3D: No. 9 Rendeli, Hangzhou, my grandmother's house, rebuilt from photographs.
 * 🗺️ **[Geometry Atlas](https://github.com/dongzhang84/geometry-atlas)** — Forty-odd famous plane geometry theorems, grouped into families and linked by how they generalize, dualize and degenerate into one another. A dozen of them are draggable. [Live →](https://dongzhang84.github.io/geometry-atlas/)
 * 🔭 **[ThalesLab](https://github.com/dongzhang84/thaleslab)** — Exact, interactive physics visualizations — the physics actually runs under the hood, not a pre-rendered animation. First piece: Noether's theorem, symmetry ↔ conservation, live.
 
